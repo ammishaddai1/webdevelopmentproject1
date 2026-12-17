@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Ammishaddai Odoom</title>
+  <meta name="description" content="Contact Ammishaddai Odoom by email or send a short message through the contact form.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Ammishaddai<span>.</span></a>
+
+    <div class="header-right">
+      <nav id="main-nav" class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <button id="theme-btn" class="theme-btn" type="button">Dark mode</button>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <p class="eyebrow">Contact</p>
+      <h1>Let's talk</h1>
+      <p class="intro-text">Have a question about my work, or just want to say hello? Send a short message below, or reach me by email or GitHub.</p>
+    </section>
+
+    <div class="contact-layout">
+      <aside class="card contact-info" aria-labelledby="info-heading">
+        <h2 id="info-heading">Other ways to reach me</h2>
+        <p>I check my email and GitHub regularly, so either of those works fine.</p>
+        <ul class="contact-list">
+          <li>
+            <span>Email</span>
+            <a href="mailto:ammishaddaiodoom17@gmail.com">ammishaddaiodoom17@gmail.com</a>
+          </li>
+          <li>
+            <span>GitHub</span>
+            <a href="https://github.com/ammishaddai1">github.com/ammishaddai1</a>
+          </li>
+          <li>
+            <span>School</span>
+            KNUST, Ghana
+          </li>
+        </ul>
+      </aside>
+
+      <section class="card contact-form" aria-labelledby="form-heading">
+        <h2 id="form-heading">Send a message</h2>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here (at least 10 characters)"></textarea>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ammishaddai Odoom. Built as a class project with HTML, CSS and JavaScript.</p>
+    <p><a href="https://github.com/ammishaddai1">GitHub</a></p>
+  </footer>
+</body>
+</html>

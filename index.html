@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ammishaddai Odoom | Student Portfolio</title>
+  <meta name="description" content="Personal portfolio of Ammishaddai Odoom, a Computer Engineering student at KNUST learning web development.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Ammishaddai<span>.</span></a>
+
+    <div class="header-right">
+      <nav id="main-nav" class="nav-links" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="theme-btn" class="theme-btn" type="button">Dark mode</button>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img class="avatar" src="images/avatar.webp" alt="Portrait photo of Ammishaddai Odoom in a red patterned shirt">
+      <div class="hero-text">
+        <p class="eyebrow">Computer Engineering student &middot; KNUST</p>
+        <h1>Ammishaddai Odoom</h1>
+        <p class="tagline">Learning to build for the web, one small project at a time.</p>
+        <p class="bio">Hi, I'm Ammishaddai. I study Computer Engineering at KNUST in Ghana and I'm currently learning HTML, CSS and JavaScript. I enjoy turning what I learn into small, working pages like the ones below.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#projects">See my projects</a>
+          <a class="btn btn-outline" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills-heading">
+      <p class="eyebrow">Toolkit</p>
+      <h2 id="skills-heading">What I'm learning</h2>
+      <ul class="skill-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Flexbox &amp; Grid</li>
+        <li>Responsive design</li>
+        <li>JavaScript basics</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Practice work</p>
+          <h2 id="projects-heading">Projects</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="layout" aria-pressed="false">Layout</button>
+          <button class="filter-btn" type="button" data-filter="js" aria-pressed="false">JavaScript</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project" data-category="layout">
+          <img src="images/project-recipe.webp" alt="Screenshot of a recipe page with ingredients, instructions and a cookie photo">
+          <div class="project-body">
+            <span class="tag">HTML &amp; CSS</span>
+            <h3>Recipe Page</h3>
+            <p>A recipe page with ingredients, instructions and a simple responsive layout.</p>
+          </div>
+        </article>
+
+        <article class="project" data-category="js">
+          <img src="images/project-todo.webp" alt="Screenshot of a to-do list app with completed and active tasks">
+          <div class="project-body">
+            <span class="tag">JavaScript</span>
+            <h3>To-Do List</h3>
+            <p>A small task list for practising arrays, click events and localStorage.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta section">
+      <div>
+        <h2>Let's connect</h2>
+        <p>If you'd like to ask about my work or just say hello, head over to the contact page.</p>
+      </div>
+      <a class="btn" href="contact.html">Go to contact page</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ammishaddai Odoom. Built as a class project with HTML, CSS and JavaScript.</p>
+    <p><a href="https://github.com/ammishaddai1">GitHub</a></p>
+  </footer>
+</body>
+</html>
